@@ -9,10 +9,12 @@
 </p>
 
 
-- 🎓 **B.E. in Computer Science and Engineering** at National Institute of Engineering, Mysore | CGPA: 8.95/10.0 (up to 6th Sem)
-- 🚀 **Full-Stack Engineer** building scalable backend systems and cloud-native applications
-- 🌱 Currently focusing on **Docker, AWS cloud architecture, and distributed systems**
-
+-  **B.E. in Computer Science and Engineering**, National Institute of Engineering, Mysore | Class of 2027 | CGPA: 8.95/10.0 (up to 6th Sem)
+-  **Full-Stack Engineer** building scalable backend systems and cloud-native applications;
+-  **Technical Writer** on [VSKript](https://vskript.netlify.app/profile/2): build logs, engineering deep dives, productivity, and systems thinking
+-  **LeetCode Knight** (peak 2116, top 5%) with a **700+ day coding streak**
+-  Currently deepening **Docker, AWS cloud architecture, and distributed systems**
+- 🔗 **Projects Avenue:** [projects.varun23.in](https://projects.varun23.in)
 ---
 
 ### 🏆 Achievements & Certifications
@@ -156,4 +158,5 @@ Backend Engineering · Cloud Computing · System Design · Developer Tools · AI
   <b>Open to Full-Stack Development, Backend Engineering & Software Engineering opportunities.</b><br>
   <a href="https://varun23.in" target="_blank"><strong>View Portfolio</strong></a> |
   <a href="https://varun23.in/pdfs/VARUN%20D%20MAGAR.pdf" target="_blank"><strong>Download Resume</strong></a>
+  <a href = "https://resume.varun23.in" target="_blank"><strong>View Resume</strong></a>
 </p>
